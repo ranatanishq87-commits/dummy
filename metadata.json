@@ -1,0 +1,6 @@
+{
+  "name": "Herbal Medicine",
+  "description": "A 5-page herbal medicine website featuring products, blog, about us, and contact pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
