@@ -11,7 +11,7 @@ export default function Home() {
         <title>Home | Herbal Medicine - Natural Healing for a Better Life</title>
         <meta name="description" content="Discover trusted herbal remedies made from 100% natural, organic ingredients to support your wellness journey." />
         <meta name="keywords" content="herbal medicine, natural healing, organic herbs, wellness remedies" />
-        <link rel="canonical" href="https://www.herbalmedicine.com/" />
+        <link rel="canonical" href="https://dummy-one-brown.vercel.app/" />
       </Helmet>
       {/* Hero Section */}
       <FadeInSection className="bg-green-50 py-20 px-4 relative overflow-hidden">
