@@ -18,7 +18,7 @@ export default function Contact() {
         <title>Contact Us | Herbal Medicine</title>
         <meta name="description" content="Get in touch with Herbal Medicine. We'd love to hear from you. Drop us a line or visit our therapeutic center." />
         <meta name="keywords" content="contact herbal medicine, herbal wellness center, customer support" />
-        <link rel="canonical" href="https://www.herbalmedicine.com/contact" />
+        <link rel="canonical" href="https://dummy-one-brown.vercel.app/contact" />
       </Helmet>
       <FadeInSection className="text-center mb-16">
         <h1 className="text-4xl md:text-5xl font-bold text-green-900 mb-4">Get in Touch</h1>

@@ -41,7 +41,7 @@ export default function Blog() {
         <title>Blog | Herbal Medicine</title>
         <meta name="description" content="Insights, tips, and science-backed information on herbal living, natural immunity, and wellness." />
         <meta name="keywords" content="health blog, herbal medicine, immunity tips, ashwagandha benefits" />
-        <link rel="canonical" href="https://www.herbalmedicine.com/blog" />
+        <link rel="canonical" href="https://dummy-one-brown.vercel.app/blog" />
       </Helmet>
       <FadeInSection className="text-center mb-12">
         <h1 className="text-4xl font-bold text-green-900 mb-4">Health Blog</h1>

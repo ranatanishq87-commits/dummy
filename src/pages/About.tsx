@@ -10,7 +10,7 @@ export default function About() {
         <title>About Us | Herbal Medicine</title>
         <meta name="description" content="Learn about our mission to promote natural wellness through high-quality herbal products inspired by traditional healing." />
         <meta name="keywords" content="about herbal medicine, our story, organic herbs, traditional healing" />
-        <link rel="canonical" href="https://www.herbalmedicine.com/about" />
+        <link rel="canonical" href="https://dummy-one-brown.vercel.app/about" />
       </Helmet>
       <div className="bg-white rounded-3xl p-8 md:p-16 shadow-xl shadow-green-900/5 border border-green-50 relative overflow-hidden text-center">
         <div className="absolute top-0 right-0 w-64 h-64 bg-green-50 rounded-bl-full -z-10 opacity-50"></div>

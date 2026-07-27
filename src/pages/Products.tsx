@@ -131,7 +131,7 @@ export default function Products() {
         <title>Products | Herbal Medicine</title>
         <meta name="description" content="Explore our range of naturally sourced, premium herbal remedies designed to balance and restore your body." />
         <meta name="keywords" content="herbal products, natural remedies, organic tea, ashwagandha, neem supplements" />
-        <link rel="canonical" href="https://www.herbalmedicine.com/products" />
+        <link rel="canonical" href="https://dummy-one-brown.vercel.app/products" />
         <script type="application/ld+json">
           {JSON.stringify(schemaMarkup)}
         </script>
